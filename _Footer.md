@@ -1,1 +1,1 @@
-[Ir para Entregas](https://github.com/moisesrs/devfamilia/wiki/Entregas) | 
+[Ir para Entregas](https://github.com/moisesrs/devfamilia/wiki/Entregas) | [Ir para Home](https://github.com/moisesrs/devfamilia/wiki)
